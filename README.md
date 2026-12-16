@@ -1,1 +1,26 @@
-# dns-intuition
+<p align="center">
+<img width="1300" height="500" alt="DNS" src="https://github.com/user-attachments/assets/4957721d-b93f-4020-8649-064433f015c1" />
+</p>
+
+<h1 align="center">Building DNS Intuition</h1>
+
+This tutorial explores how DNS name resolution works by creating and modifying A and CNAME records within Active Directory. We experiment with DNS caching, hostname resolution, and the `ipconfig /flushdns` command to understand how clients retrieve updated DNS records.
+
+<h2>Environments and Technologies Used</h2>
+
+- Microsoft Azure (Virtual Machines/Compute)
+- Remote Desktop
+- Domain Name System (DNS)
+
+<h2>Operating Systems Used </h2>
+
+- Windows 10</b> (21H2)
+
+<h2>List of Prerequisites</h2>
+
+- Active Directory Virtual Machine
+- Client Machine joined to your domain
+
+<h2>DNS Concepts in Practice</h2>
+
+Where they at tho!?
