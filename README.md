@@ -9,17 +9,24 @@ This tutorial explores how DNS name resolution works by creating and modifying A
 <h2>Environments and Technologies Used</h2>
 
 - Microsoft Azure (Virtual Machines/Compute)
-- Remote Desktop
+- Remote Desktop (RDP)
+- Active Directory Domain Services (AD DS)
 - Domain Name System (DNS)
 
 <h2>Operating Systems Used </h2>
 
 - Windows 10</b> (21H2)
+- Windows Server (Domain Controller)
 
 <h2>List of Prerequisites</h2>
 
-- Active Directory Virtual Machine
-- Client Machine joined to your domain
+- Microsoft Azure account
+- Windows Server VM configured as a Domain Controller (DC-1)
+- Active Directory Domain Services (AD DS) installed and configured
+- DNS Server role installed and configured
+- Windows 10 Client VM (Client-1)
+- Client-1 Joints to the Active Directory domain
+- Network connectivity between DC-1 and Client-1
 
 <h2>DNS Concepts in Practice</h2>
 
