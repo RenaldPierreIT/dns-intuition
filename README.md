@@ -17,6 +17,7 @@ This tutorial explores how DNS name resolution works by creating and modifying A
 
 - Windows 10</b> (21H2)
 - Windows Server (Domain Controller)
+- DNS Server role
 
 <h2>List of Prerequisites</h2>
 
