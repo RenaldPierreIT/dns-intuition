@@ -23,11 +23,11 @@ This tutorial explores how DNS name resolution works by creating and modifying A
 
 - Microsoft Azure account
 - Windows Server VM configured as a Domain Controller (DC-1)
+- Windows 10 Client VM (Client-1)
+- Client-1 Jointed to the Active Directory domain
+- Network connectivity between DC-1 and Client-1
 - Active Directory Domain Services (AD DS) installed and configured
 - DNS Server role installed and configured
-- Windows 10 Client VM (Client-1)
-- Client-1 Joints to the Active Directory domain
-- Network connectivity between DC-1 and Client-1
 
 <h2>DNS Concepts in Practice</h2>
 
