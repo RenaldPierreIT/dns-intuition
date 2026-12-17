@@ -4,7 +4,7 @@
 
 <h1 align="center">Building DNS Intuition</h1>
 
-This tutorial explores how DNS name resolution works by creating and modifying A and CNAME records within Active Directory. We experiment with DNS caching, hostname resolution, and the `ipconfig /flushdns` command to understand how clients retrieve updated DNS records.
+This tutorial explores DNS name resolution through hands-on experimentation with A and CNAME records, hostname resolution, DNS caching, and the `ipconfig /flushdns` command to understand how clients retrieve updated DNS records.
 
 <h2>Environments and Technologies Used</h2>
 
