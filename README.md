@@ -34,5 +34,5 @@ This tutorial explores how DNS name resolution works by creating and modifying A
 <br />
 
 <div align="center">
-<h3>Loading....</h3>
+<h3>Loading Content....</h3>
 </div>
