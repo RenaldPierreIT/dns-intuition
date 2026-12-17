@@ -12,6 +12,7 @@ This tutorial explores how DNS name resolution works by creating and modifying A
 - Remote Desktop (RDP)
 - Active Directory Domain Services (AD DS)
 - Domain Name System (DNS)
+- Command Prompt (CMD)
 
 <h2>Operating Systems Used </h2>
 
