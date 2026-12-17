@@ -31,4 +31,8 @@ This tutorial explores how DNS name resolution works by creating and modifying A
 
 <h2>DNS Concepts in Practice</h2>
 
-Where they at tho!?
+<br />
+
+<div align="center">
+<h3>Loading....</h3>
+</div>
