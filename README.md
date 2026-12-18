@@ -11,7 +11,6 @@ This tutorial explores DNS name resolution through hands-on experimentation with
 - Microsoft Azure (Virtual Machines/Compute)
 - Remote Desktop (RDP)
 - Active Directory Domain Services (AD DS)
-- Domain Name System (DNS)
 - Command Prompt (CMD)
 
 <h2>Operating Systems Used </h2>
