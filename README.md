@@ -31,10 +31,12 @@ This tutorial explores DNS name resolution through hands-on experimentation with
 
 <h2>DNS Concepts in Practice</h2>
 
-<br />
+<br>
 
 > [!NOTE]
 > This lab builds on a previous lab in which I joined Client-1 to mydomain.com. I will be logged in as Jane Doe (an administrator account) on both the Client-1 and domain controller (DC-1) VMs. For the lab to work properly, you must be logged in as an administrator.
+
+Pic: <!-- Microsoft Azure DC-1 & Client-1 -->
 
 <div align="center">
 <h3>Loading....</h3>
