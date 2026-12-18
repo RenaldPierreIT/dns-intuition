@@ -34,6 +34,9 @@ This tutorial explores DNS name resolution through hands-on experimentation with
 
 <br />
 
+> [!NOTE]
+> This lab builds on a previous lab in which I joined client-1 to mydomain.com. I will be logged in as Jane Doe (an administrator account) on both the client and domain controller VMs. For the lab to work properly, you must be logged in as an administrator.
+
 <div align="center">
 <h3>Loading....</h3>
 </div>
