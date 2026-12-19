@@ -46,4 +46,4 @@ This officially concludes the DNS tutorial.
 
 <br>
 
-<h3>Purpose</h3>: 
+<h3>Purpose:</h3> 
