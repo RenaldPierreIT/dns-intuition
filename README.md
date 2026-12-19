@@ -41,3 +41,9 @@ Pic: <!-- Microsoft Azure DC-1 & Client-1 -->
 <div align="center">
 <h3>Loading....</h3>
 </div>
+
+This officially concludes the DNS tutorial.
+
+<br>
+
+<h3>Purpose</h3>: 
