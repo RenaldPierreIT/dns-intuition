@@ -4,7 +4,9 @@
 
 <h1 align="center">Building DNS Intuition</h1>
 
-This tutorial explores DNS name resolution through hands-on experimentation with A and CNAME records, hostname resolution, DNS caching, and the `ipconfig /flushdns` command to understand how clients retrieve updated DNS records.
+<p>
+This tutorial explores DNS name resolution through hands-on experimentation with A and CNAME records, hostname resolution, DNS caching, and cache flushing to understand how clients resolve hostnames and retrieve updated DNS records.
+</p>
 
 <h2>Environments and Technologies Used</h2>
 
