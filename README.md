@@ -19,7 +19,6 @@ This tutorial explores DNS name resolution through hands-on experimentation with
 
 - Windows 10</b> (21H2)
 - Windows Server (Domain Controller)
-- DNS Server role
 
 <h2>List of Prerequisites</h2>
 
