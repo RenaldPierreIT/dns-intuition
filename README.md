@@ -27,8 +27,8 @@ This tutorial explores DNS name resolution through hands-on experimentation with
 - Windows 10 Client VM (Client-1)
 - Client-1 Jointed to the Active Directory domain
 - Network connectivity between DC-1 and Client-1
-- Active Directory Domain Services (AD DS) installed and configured
-- DNS Server role installed and configured
+<!--Active Directory Domain Services (AD DS) installed and configured-->
+<!--- DNS Server role installed and configured-->
 
 <h2>DNS Concepts in Practice</h2>
 
