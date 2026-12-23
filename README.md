@@ -156,7 +156,7 @@ To do this, run the command `ipconfig /flushdns` to clear the local DNS cache. N
 
 <h3 align="center">CNAME Record Walkthrough</h3>
 
-In this section, we'll create a CNAME record that points the arbitrary hostname *search* to **www.google.com**.
+In this section, we'll create a CNAME record that points the arbitrary hostname **search** to **www.google.com**.
 
 <p>In layman’s terms, a CNAME is like telling the internet: "When someone looks for this name, look up that name instead."</p>
 
@@ -175,7 +175,7 @@ In this section, we'll create a CNAME record that points the arbitrary hostname 
 <br>
 <br>
 
-Once we navigate back to Client-1, open Command Prompt and run the command ping search. We should see that the hostname *search* resolves to **www.google.com** and returns its corresponding IP address, **142.250.31.104**.
+Once we navigate back to Client-1, open Command Prompt and run the command ping search. We should see that the hostname **search** resolves to **www.google.com** and returns its corresponding IP address, **142.250.31.104**.
 
 Lastly, run the command `nslookup search` to verify that the DNS server resolves the alias *search* to **www.google.com**.
 
